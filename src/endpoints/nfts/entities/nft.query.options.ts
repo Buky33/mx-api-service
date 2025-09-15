@@ -7,6 +7,7 @@ export class NftQueryOptions {
 
   withOwner?: boolean;
   withSupply?: boolean;
+  withAssets?: boolean;
   withReceivedAt?: boolean;
 
   validate(size: number): void {
